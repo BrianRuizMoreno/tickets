@@ -1,0 +1,7 @@
+{
+  "name": "ERP Ticket Scanner",
+  "description": "Aplicación para escanear recibos, procesar con OCR vía n8n y enviar a ERP.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
